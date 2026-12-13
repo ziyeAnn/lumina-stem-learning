@@ -1,0 +1,58 @@
+/* Student analytics layout only.
+   These selectors are intentionally scoped so class management and class analytics
+   keep their existing layout and behavior. */
+
+.lm-student-analytics-page {
+    min-width: 0;
+}
+
+.lm-student-analytics-page .lm-student-chart-grid {
+    max-width: none;
+    margin: 0 0 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+.lm-student-analytics-page .lm-student-chart-grid > .lm-chart-card,
+.lm-student-analytics-page .lm-student-profile-grid > .lm-chart-card {
+    min-width: 0;
+    height: 100%;
+}
+
+.lm-student-analytics-page .lm-student-profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lm-student-analytics-page .lm-student-profile-grid > section {
+    min-width: 0;
+}
+
+.lm-student-analytics-page .lm-student-profile-grid .lm-chart-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.lm-student-analytics-page .lm-student-profile-grid .lm-chart-card > .echarts-for-react {
+    flex: 1 1 auto;
+    min-height: 250px;
+}
+
+@media (max-width: 900px) {
+    .lm-student-analytics-page .lm-student-chart-grid,
+    .lm-student-analytics-page .lm-student-profile-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .lm-student-analytics-page .lm-student-chart-grid {
+        gap: 14px;
+        margin-bottom: 18px;
+    }
+
+    .lm-student-analytics-page .lm-student-profile-grid {
+        gap: 14px;
+        margin-bottom: 18px;
+    }
+}

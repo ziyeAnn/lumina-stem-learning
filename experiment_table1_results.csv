@@ -1,0 +1,5 @@
+Model / Architecture,Precision,Recall,F1-Score,Avg Latency (ms),Avg Token Cost
+Rule-based ITS,0.6857,0.6534,0.6691,120 ± 15,0
+Single LLM (GPT-4),0.7765,0.7959,0.7861,1450 ± 180,420
+Non-Fuzzy MAS,0.8343,0.8004,0.8170,980 ± 110,680
+Proposed (Fuzzy-MAS),0.9041,0.9165,0.9103,620 ± 65,510

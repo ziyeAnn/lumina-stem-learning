@@ -1,0 +1,121 @@
+/* =========================================
+   Global Reset
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  margin: 0;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background-color: #f5f6f8;
+
+  /* 很重要：
+     不要使用 Vite 默认的 display:flex / place-items:center
+  */
+  display: block;
+}
+
+
+/* =========================================
+   React Root
+========================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  /* 防止 Vite 默认 max-width 限制 */
+  max-width: none;
+
+  text-align: left;
+}
+
+
+/* =========================================
+   Basic Elements
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+button {
+  transition:
+    opacity 0.15s ease,
+    transform 0.15s ease;
+}
+
+
+button:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+
+pre {
+  margin: 0;
+}
+
+
+/* =========================================
+   Scrollbar
+========================================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+  background: #eeeeee;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: #bdbdbd;
+  border-radius: 5px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999999;
+}
